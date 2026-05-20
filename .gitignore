@@ -1,0 +1,8 @@
+# Ignore local data files and models
+data/
+.chunks/
+__pycache__/
+*.csv
+
+# Ignore local system files
+.env
